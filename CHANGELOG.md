@@ -2,6 +2,12 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field. The same notes go to GitHub and Modrinth.
 
+## 2.24.3
+
+### Changed
+
+- 📦 **Fresher builds underneath.** The plugin is built against Paper 26.3 build 271, the Fabric mod against Fabric API 0.167.0, and the NeoForge mod against NeoForge 26.3.0.118, with the PostgreSQL driver 42.7.15 inside. The mods’ loot pages are checked against JEI 31.24. Nothing changes in how bosses play.
+
 ## 2.24.2
 
 ### Changed
