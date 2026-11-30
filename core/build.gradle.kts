@@ -15,7 +15,7 @@ dependencies {
   api("org.jetbrains.exposed:exposed-core:$exposedVersion")
   api("org.jetbrains.exposed:exposed-jdbc:$exposedVersion")
   api("com.zaxxer:HikariCP:7.1.0")
-  api("org.postgresql:postgresql:42.7.14")
+  api("org.postgresql:postgresql:42.7.15")
   // MariaDB's driver also talks to MySQL; MySQL's own is GPL.
   api("org.mariadb.jdbc:mariadb-java-client:4.0.0")
   // Every platform brings its own SQLite driver (Paper does; the mods will carry one), so it stays out of the jar.

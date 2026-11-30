@@ -22,7 +22,7 @@ dependencies {
   compileOnly("org.xerial:sqlite-jdbc:3.54.1.0")
   // Optional plugins: their classes load only when they're on the server.
   compileOnly("me.clip:placeholderapi:2.12.3")
-  compileOnly("com.djrapitops:plan-api:5.9-R1.3")
+  compileOnly("com.djrapitops:plan-api:5.9-R1.4")
   compileOnly("io.github.miniplaceholders:miniplaceholders-api:3.2.0")
   compileOnly("com.github.GriefPrevention:GriefPrevention:16.18.7") { isTransitive = false }
   compileOnly("com.sk89q.worldguard:worldguard-bukkit:7.0.21")
