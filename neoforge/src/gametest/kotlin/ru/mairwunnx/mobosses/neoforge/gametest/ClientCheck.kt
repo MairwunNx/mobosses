@@ -121,7 +121,7 @@ object ClientCheck {
           listOfNotNull(
             "Mo’Bosses didn't start in a singleplayer world".takeIf { mod == null },
             "the database isn't inside the world's save".takeUnless { mod?.data?.toPath()?.normalize()?.startsWith(server.getWorldPath(LevelResource.ROOT).normalize()) == true },
-            "the configs aren't in config/mobosses/".takeUnless { mod?.folder == FMLPaths.CONFIGDIR.get().resolve("mobosses").toFile() && mod.folder.resolve("config.yml").exists() },
+            "the configs aren't in config/mobosses/".takeUnless { mod?.folder == FMLPaths.CONFIGDIR.get().resolve("mobosses").toFile() && mod?.folder?.resolve("config.yml")?.exists() == true },
             "the owner reads ${mod?.texts?.languageOf(owner)}, not the client's Russian".takeUnless { mod?.texts?.languageOf(owner) == "ru" },
             "the world's owner can't reload without cheats".takeUnless { Perms.check(owner.createCommandSourceStack(), Permissions.RELOAD) },
             "the player's spawn made ${mod?.bosses?.all?.size} bosses".takeUnless { mod?.bosses?.all?.size == 1 },

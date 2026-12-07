@@ -36,7 +36,7 @@ class SingleplayerClientTest : FabricClientGameTest {
         listOfNotNull(
           "Mo’Bosses didn't start in a singleplayer world".takeIf { mod == null },
           "the database isn't inside the world's save".takeUnless { mod?.data?.toPath()?.normalize()?.startsWith(server.getWorldPath(LevelResource.ROOT).normalize()) == true },
-          "the configs aren't in config/mobosses/".takeUnless { mod?.folder == FabricLoader.getInstance().configDir.resolve("mobosses").toFile() && mod.folder.resolve("config.yml").exists() },
+          "the configs aren't in config/mobosses/".takeUnless { mod?.folder == FabricLoader.getInstance().configDir.resolve("mobosses").toFile() && mod?.folder?.resolve("config.yml")?.exists() == true },
           "the owner reads ${mod?.texts?.languageOf(owner)}, not the client's Russian".takeUnless { mod?.texts?.languageOf(owner) == "ru" },
           "the world's owner can't reload without cheats".takeUnless { Perms.check(owner.createCommandSourceStack(), Permissions.RELOAD) },
         )
