@@ -80,7 +80,7 @@ dependencies {
   // Mod Menu's button opens the settings screen; asked only when it's there.
   "clientCompileOnly"("maven.modrinth:modmenu:21.0.2") { isTransitive = false }
   // JEI in the client test, to see the loot pages in a game, with MezzConfig, which it needs since 31.23.
-  listOf("maven.modrinth:jei:s5IfQyC6", "maven.modrinth:mezzconfig:26GXFp06").forEach { "gametestImplementation"(it) { isTransitive = false } }
+  listOf("maven.modrinth:jei:E9rh5OqA", "maven.modrinth:mezzconfig:26GXFp06").forEach { "gametestImplementation"(it) { isTransitive = false } }
   // Allay's expansion API, which the game tests run Mo’Bosses' tools through without Allay.
   "gametestImplementation"("chat.allay:allay-expansion:2.0.0")
   // And WorldAPI's, to run Mo’Bosses' actions without WorldAPI.
