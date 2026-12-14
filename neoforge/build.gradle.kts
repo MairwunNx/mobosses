@@ -10,7 +10,7 @@ plugins {
 val minecraft = "26.3"
 val neoforgeVersion = "26.3.0.119"
 val adventureVersion = "5.2.0"
-val sqlite = "3.54.1.0"
+val sqlite = "3.55.0.0"
 
 // Each platform's jar carries its name, as “Platforms” in CLAUDE.md says: mobosses-neoforge-X.Y.Z.jar.
 base {
@@ -102,8 +102,8 @@ dependencies {
   "gametestCompileOnly"(project(":modcore")) { isTransitive = false }
   "clientCompileOnly"(project(":modcore")) { isTransitive = false }
   // REI's annotation, by which REI finds the loot pages' plugin on NeoForge.
-  "clientCompileOnly"("maven.modrinth:rei:uwE0PJmc") { isTransitive = false }
-  "clientCompileOnly"("me.shedaniel:RoughlyEnoughItems-api:26.3.824") { isTransitive = false }
+  "clientCompileOnly"("maven.modrinth:rei:I2vNgo07") { isTransitive = false }
+  "clientCompileOnly"("me.shedaniel:RoughlyEnoughItems-api:26.3.825") { isTransitive = false }
   "clientImplementation"(project(":core")) { exclude(group = "org.slf4j") }
   adventure.forEach { "clientImplementation"(it) { exclude(group = "com.google.code.gson") } }
   "gametestImplementation"(project(":core")) { exclude(group = "org.slf4j") }
@@ -113,8 +113,8 @@ dependencies {
   // And WorldAPI's, to run Mo’Bosses' actions without WorldAPI.
   "gametestImplementation"("com.mairwunnx:worldapi-expansion:2.1.0")
   // REI with Cloth Config and Architectury in the dev runs, to see the loot pages in a game.
-  "gametestCompileOnly"("me.shedaniel:RoughlyEnoughItems-api:26.3.824") { isTransitive = false }
-  listOf("maven.modrinth:rei:uwE0PJmc", "maven.modrinth:cloth-config:KWfYVFYi", "maven.modrinth:architectury-api:qsquQ3dx").forEach { "gametestRuntimeOnly"(it) { isTransitive = false } }
+  "gametestCompileOnly"("me.shedaniel:RoughlyEnoughItems-api:26.3.825") { isTransitive = false }
+  listOf("maven.modrinth:rei:I2vNgo07", "maven.modrinth:cloth-config:me0X3Hfe", "maven.modrinth:architectury-api:qsquQ3dx").forEach { "gametestRuntimeOnly"(it) { isTransitive = false } }
   adventure.forEach { "gametestImplementation"(it) { exclude(group = "com.google.code.gson") } }
   shade(project(":core")) { exclude(group = "org.slf4j") }
   shade(project(":modcore")) { isTransitive = false }

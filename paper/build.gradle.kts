@@ -19,14 +19,14 @@ dependencies {
   // bStats, shaded and relocated: it refuses to run under its own package.
   implementation("org.bstats:bstats-bukkit:3.2.1")
   // Paper ships the SQLite driver, so it stays out of the jar.
-  compileOnly("org.xerial:sqlite-jdbc:3.54.1.0")
+  compileOnly("org.xerial:sqlite-jdbc:3.55.0.0")
   // Optional plugins: their classes load only when they're on the server.
   compileOnly("me.clip:placeholderapi:2.12.3")
   compileOnly("com.djrapitops:plan-api:5.9-R1.5")
   compileOnly("io.github.miniplaceholders:miniplaceholders-api:3.2.0")
   compileOnly("com.github.GriefPrevention:GriefPrevention:16.18.7") { isTransitive = false }
-  compileOnly("com.sk89q.worldguard:worldguard-bukkit:7.0.21")
-  compileOnly("net.coreprotect:coreprotect:24.1") { isTransitive = false }
+  compileOnly("com.sk89q.worldguard:worldguard-bukkit:7.0.22")
+  compileOnly("net.coreprotect:coreprotect:25.0") { isTransitive = false }
   // WorldAPI brings these classes; Mo’Bosses only compiles against them.
   compileOnly("com.mairwunnx:worldapi-expansion:2.1.0")
   // So does Allay, the AI helper, for its expansion API.

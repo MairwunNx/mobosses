@@ -2,6 +2,12 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field. The same notes go to GitHub and Modrinth.
 
+## 2.24.5
+
+### Changed
+
+- 📦 **Fresher builds underneath.** The plugin is built against Paper 26.3 build 277, WorldGuard 7.0.22, and CoreProtect 25.0, which runs on 26.3, the Fabric mod against Fabric API 0.169.4, and both mods carry the SQLite driver 3.55.0.0. The NeoForge mod’s loot pages are checked against REI 26.3.825. Nothing changes in how bosses play.
+
 ## 2.24.4
 
 ### Changed

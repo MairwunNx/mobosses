@@ -14,7 +14,7 @@ val minecraft = "26.3"
 val loader = "0.20.1"
 val fabricApi = "0.169.4+26.3"
 val adventureVersion = "5.2.0"
-val sqlite = "3.54.1.0"
+val sqlite = "3.55.0.0"
 
 // Each platform's jar carries its name, as “Platforms” in CLAUDE.md says: mobosses-fabric-X.Y.Z.jar.
 base {
@@ -78,9 +78,9 @@ dependencies {
   // Optional mods Mo’Bosses will talk to, asked only when they're loaded; they bring these classes.
   compileOnly("me.lucko:fabric-permissions-api:0.7.2")
   // Mod Menu's button opens the settings screen; asked only when it's there.
-  "clientCompileOnly"("maven.modrinth:modmenu:21.0.2") { isTransitive = false }
+  "clientCompileOnly"("maven.modrinth:modmenu:21.0.3") { isTransitive = false }
   // JEI in the client test, to see the loot pages in a game, with MezzConfig, which it needs since 31.23.
-  listOf("maven.modrinth:jei:E9rh5OqA", "maven.modrinth:mezzconfig:26GXFp06").forEach { "gametestImplementation"(it) { isTransitive = false } }
+  listOf("maven.modrinth:jei:E9rh5OqA", "maven.modrinth:mezzconfig:nz9emnwA").forEach { "gametestImplementation"(it) { isTransitive = false } }
   // Allay's expansion API, which the game tests run Mo’Bosses' tools through without Allay.
   "gametestImplementation"("chat.allay:allay-expansion:2.0.0")
   // And WorldAPI's, to run Mo’Bosses' actions without WorldAPI.
