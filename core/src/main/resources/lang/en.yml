@@ -238,7 +238,7 @@ abilities:
   frost_nova: "<boss><boss_name></boss> breathes a <item>frost nova</item>!"
   grapple: "<boss><boss_name></boss> drags you closer!"
   potion_volley: "<boss><boss_name></boss> hurls <item>potions</item> at you!"
-  fireball_barrage: "<boss><boss_name></boss> unleashes a <item>fireball barrage</item>!"
+  fireball_barrage: "<boss><boss_name></boss> fires a <item>fireball barrage</item>!"
   aimed_volley: "<boss><boss_name></boss> looses an <item>aimed volley</item>!"
   pounce: "<boss><boss_name></boss> pounces!"
   swap: "<boss><boss_name></boss> <item>swaps places</item> with you!"
