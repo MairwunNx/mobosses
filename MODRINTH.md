@@ -42,3 +42,5 @@ The [wiki](https://github.com/MairwunNx/mobosses/wiki) explains everything else:
 - **[minecraft-grafana](https://github.com/MairwunNx/minecraft-grafana)** – the Grafana dashboard for WorldAPI.
 
 [IP Geolocation by DB-IP](https://db-ip.com), licensed under CC BY 4.0.
+
+> Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.
