@@ -15,10 +15,6 @@
 
 [Русская версия](https://github.com/MairwunNx/mobosses/blob/master/README.RU.md)
 
-Mo’Bosses runs on Moonlands, my hard survival server with friends. Come in and meet its bosses.
-
-[![Play on Moonlands: hard mobs, bosses, AI, claims. minecraft.mairwunnx.com](https://raw.githubusercontent.com/MairwunNx/mobosses/master/media/og-adv-image.png)](https://minecraft.mairwunnx.com)
-
 ## What you get
 
 - **25 kinds of bosses in six classes**, from Common to Mythic, from zombies and skeletons to blazes, breezes, ravagers, and guardians.
@@ -45,6 +41,10 @@ The [wiki](https://github.com/MairwunNx/mobosses/wiki) has everything else.
 **For players and server owners:** [Installation](https://github.com/MairwunNx/mobosses/wiki/Installation) · [Fabric and NeoForge](https://github.com/MairwunNx/mobosses/wiki/Mods) · [First steps](https://github.com/MairwunNx/mobosses/wiki/First-steps) · [Bosses and classes](https://github.com/MairwunNx/mobosses/wiki/Bosses-and-classes) · [Abilities](https://github.com/MairwunNx/mobosses/wiki/Abilities) · [Minions](https://github.com/MairwunNx/mobosses/wiki/Minions) · [Loot and rewards](https://github.com/MairwunNx/mobosses/wiki/Loot-and-rewards) · [Player levels](https://github.com/MairwunNx/mobosses/wiki/Player-levels) · [Claims and protection](https://github.com/MairwunNx/mobosses/wiki/Claims-and-protection) · [Commands and permissions](https://github.com/MairwunNx/mobosses/wiki/Commands-and-permissions) · [Configuration](https://github.com/MairwunNx/mobosses/wiki/Configuration) · [Languages](https://github.com/MairwunNx/mobosses/wiki/Languages) · [Integrations](https://github.com/MairwunNx/mobosses/wiki/Integrations) · [Upgrading from 1.x](https://github.com/MairwunNx/mobosses/wiki/Upgrading-from-1.x) · [FAQ](https://github.com/MairwunNx/mobosses/wiki/FAQ)
 
 **For developers:** [Building from source](https://github.com/MairwunNx/mobosses/wiki/Building-from-source) · [Architecture](https://github.com/MairwunNx/mobosses/wiki/Architecture) · [Development](https://github.com/MairwunNx/mobosses/wiki/Development) · [Releasing](https://github.com/MairwunNx/mobosses/wiki/Releasing)
+
+## Try it live
+
+Mo’Bosses runs on Moonlands, my hard survival server. Join at `minecraft.mairwunnx.com` and meet its bosses.
 
 ## Related projects
 

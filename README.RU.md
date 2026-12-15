@@ -15,10 +15,6 @@
 
 [English version](https://github.com/MairwunNx/mobosses/blob/master/README.md)
 
-Mo’Bosses работает на Moonlands — моём сервере со сложным выживанием для друзей. Заходите и познакомьтесь с его боссами.
-
-[![Играйте на Moonlands: сложные мобы, боссы, ИИ, приваты. ru.minecraft.mairwunnx.com](https://raw.githubusercontent.com/MairwunNx/mobosses/master/media/og-adv-image.ru.png)](https://ru.minecraft.mairwunnx.com)
-
 ## Что внутри
 
 - **25 видов боссов шести классов**, от обычного до мифического, от зомби и скелетов до ифритов, вихрей, разорителей и стражей.
@@ -45,6 +41,10 @@ Mo’Bosses работает на Moonlands — моём сервере со с�
 **Игрокам и владельцам серверов:** [Installation](https://github.com/MairwunNx/mobosses/wiki/Installation) · [Fabric and NeoForge](https://github.com/MairwunNx/mobosses/wiki/Mods) · [First steps](https://github.com/MairwunNx/mobosses/wiki/First-steps) · [Bosses and classes](https://github.com/MairwunNx/mobosses/wiki/Bosses-and-classes) · [Abilities](https://github.com/MairwunNx/mobosses/wiki/Abilities) · [Minions](https://github.com/MairwunNx/mobosses/wiki/Minions) · [Loot and rewards](https://github.com/MairwunNx/mobosses/wiki/Loot-and-rewards) · [Player levels](https://github.com/MairwunNx/mobosses/wiki/Player-levels) · [Claims and protection](https://github.com/MairwunNx/mobosses/wiki/Claims-and-protection) · [Commands and permissions](https://github.com/MairwunNx/mobosses/wiki/Commands-and-permissions) · [Configuration](https://github.com/MairwunNx/mobosses/wiki/Configuration) · [Languages](https://github.com/MairwunNx/mobosses/wiki/Languages) · [Integrations](https://github.com/MairwunNx/mobosses/wiki/Integrations) · [Upgrading from 1.x](https://github.com/MairwunNx/mobosses/wiki/Upgrading-from-1.x) · [FAQ](https://github.com/MairwunNx/mobosses/wiki/FAQ)
 
 **Разработчикам:** [Building from source](https://github.com/MairwunNx/mobosses/wiki/Building-from-source) · [Architecture](https://github.com/MairwunNx/mobosses/wiki/Architecture) · [Development](https://github.com/MairwunNx/mobosses/wiki/Development) · [Releasing](https://github.com/MairwunNx/mobosses/wiki/Releasing)
+
+## Попробовать вживую
+
+Mo’Bosses работает на Moonlands — моём сервере со сложным выживанием. Заходите на `ru.minecraft.mairwunnx.com` и встретьте его боссов.
 
 ## Связанные проекты
 
