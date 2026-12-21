@@ -3,7 +3,7 @@ plugins {
   kotlin("plugin.serialization")
 }
 
-val exposedVersion = "1.6.1"
+val exposedVersion = "1.6.2"
 val adventureVersion = "5.2.0"
 
 // Everything that doesn't touch a game platform: no Bukkit, no Minecraft, no loader. The formulas, the config models and
