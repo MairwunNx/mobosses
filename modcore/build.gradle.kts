@@ -20,7 +20,7 @@ kotlin.sourceSets.named("gametest") {
 // Whatever spawns, fights, and rewards bosses the same way on Fabric and NeoForge lives here; `fabric` and `neoforge`
 // hand in what their loader does differently (see `Loader`). Only a frame so far: the mods make no bosses yet.
 neoForge {
-  neoFormVersion = "26.3-1"
+  neoFormVersion = "26.3-2"
   addModdingDependenciesTo(gametest)
 }
 
