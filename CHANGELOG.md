@@ -2,11 +2,17 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field. The same notes go to GitHub and Modrinth.
 
+## 2.24.6
+
+### Changed
+
+- 📦 **Fresher builds underneath.** Every jar carries Exposed 1.6.2, the Fabric mod is built against Fabric API 0.170.0, and both mods against NeoForm 26.3-2. Nothing changes in how bosses play.
+
 ## 2.24.5
 
 ### Changed
 
-- 📦 **Fresher builds underneath.** The plugin is built against Paper 26.3 build 277, WorldGuard 7.0.22, and CoreProtect 25.0, which runs on 26.3, the Fabric mod against Fabric API 0.170.0, and both mods against NeoForm 26.3-2. Every jar carries Exposed 1.6.2, and both mods the SQLite driver 3.55.0.0. The NeoForge mod’s loot pages are checked against REI 26.3.825. Nothing changes in how bosses play.
+- 📦 **Fresher builds underneath.** The plugin is built against Paper 26.3 build 277, WorldGuard 7.0.22, and CoreProtect 25.0, which runs on 26.3, the Fabric mod against Fabric API 0.169.4, and both mods carry the SQLite driver 3.55.0.0. The NeoForge mod’s loot pages are checked against REI 26.3.825. Nothing changes in how bosses play.
 
 ## 2.24.4
 
