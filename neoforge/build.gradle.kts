@@ -114,7 +114,7 @@ dependencies {
   "gametestImplementation"("com.mairwunnx:worldapi-expansion:2.1.0")
   // REI with Cloth Config and Architectury in the dev runs, to see the loot pages in a game.
   "gametestCompileOnly"("me.shedaniel:RoughlyEnoughItems-api:26.3.825") { isTransitive = false }
-  listOf("maven.modrinth:rei:I2vNgo07", "maven.modrinth:cloth-config:me0X3Hfe", "maven.modrinth:architectury-api:qsquQ3dx").forEach { "gametestRuntimeOnly"(it) { isTransitive = false } }
+  listOf("maven.modrinth:rei:I2vNgo07", "maven.modrinth:cloth-config:me0X3Hfe", "maven.modrinth:architectury-api:KU2QedXQ").forEach { "gametestRuntimeOnly"(it) { isTransitive = false } }
   adventure.forEach { "gametestImplementation"(it) { exclude(group = "com.google.code.gson") } }
   shade(project(":core")) { exclude(group = "org.slf4j") }
   shade(project(":modcore")) { isTransitive = false }
