@@ -2,6 +2,12 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field. The same notes go to GitHub and Modrinth.
 
+## 2.24.7
+
+### Changed
+
+- 📦 **Fresher builds underneath.** The plugin is built against Paper 26.3 build 278. Nothing changes in how bosses play.
+
 ## 2.24.6
 
 ### Changed
